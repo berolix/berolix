@@ -38,11 +38,11 @@ Berolix puts them on one page.
 ## What you get
 
 - **One page per bearing** — every manufacturer that publishes it, with its own designation, load ratings, speed limits, and the catalogue edition behind each figure.
-- **Designation decoded** — prefix, bore code, dimension series, suffix and clearance, each explained in place.
+- **Designation decoded** — prefix, bore code, dimension series, suffix and clearance, explained type by type in the designation guides.
 - **Seal and shield variants grouped** — every `2RS`, `2Z`, `DDU`, `LLB` writing for a base model on one page, each writing keeping its own row and its own speed limit.
-- **Same-dimension neighbours** — every model that shares the bore, the outside diameter or the width, across all eight types.
+- **Same-dimension neighbours** — every model that shares the bore, the outside diameter or the width, across bearing types.
 - **Three ways in** — search a designation, search another brand's writing (e.g. `6205DDU`), or pick d × D × B when you only have the shaft.
-- **Guides rather than keyword pages** — how each of the eight designation systems works, plus a preliminary selection wizard.
+- **A selection wizard** — a preliminary model when you have the application, not the part number.
 
 ## The same bearing, five catalogues
 
