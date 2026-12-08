@@ -64,7 +64,7 @@ The same bearing is printed with 23 different seal and shield writings across th
 
 ![Sealed versions of 6205, grouping every seal and shield writing with its own speed limit](assets/screenshots/6205-sealed-variants.png)
 
-**[See the full 6205 page →](https://www.berolix.com/bearings/6205/)** — every value, the bearing schematic, clearance/cage/material data, and all 23 variants.
+**[See the full 6205 page →](https://www.berolix.com/bearings/6205/)** — every value, the bearing schematic, and clearance, cage and material data. **[Compare all 23 seal and shield writings →](https://www.berolix.com/bearings/6205/sealed/)**
 
 ## Coverage
 
@@ -90,11 +90,11 @@ Coverage is uneven by design. Timken dominates the inch-series tapered roller be
 
 Five rules applied to every value:
 
-1. **Every figure has a source.** Each manufacturer block cites the catalogue, edition and table it came from, printed under the table.
+1. **Every figure has a source.** Each manufacturer block cites the catalogue and edition it came from, printed under the table.
 2. **Missing stays missing.** A value the catalogue does not print is omitted and rendered as `—`. It is never borrowed from another brand.
 3. **Speed systems stay separate.** Reference/limiting and grease/oil are different measurements; the site never converts one into the other.
-4. **Disagreements are shown.** When catalogues print different boundary dimensions for the same designation, each brand block carries its own dimensions and a note instead of being silently normalised.
-5. **Writings stay verbatim.** SKF `6205 N` and NSK `6205N` are both preserved, because the spacing is how each catalogue prints it.
+4. **Disagreements stay visible.** Brands are never averaged into one figure: each keeps its own line and its own source, so a discrepancy remains a discrepancy.
+5. **Writings stay verbatim.** A shielded 6205 is `6205-2Z` at SKF, `6205ZZ` at NSK and NTN, and `6205-C-2Z` at Schaeffler; each catalogue's own hyphenation is kept instead of normalised into one string.
 
 ## About this repository
 
